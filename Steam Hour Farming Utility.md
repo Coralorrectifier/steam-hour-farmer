@@ -25,7 +25,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/EBuhKiiSacdLhgj1l">
+  <a href="https://share.google/yoTb0JpXt6Y9UzckW">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=7986CB" alt="Open the Guide" />
   </a>
 </div>
@@ -188,7 +188,7 @@ Check trading cards, hours, and achievements.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/EBuhKiiSacdLhgj1l">
+  <a href="https://share.google/yoTb0JpXt6Y9UzckW">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=7986CB" alt="Start the Guide" />
   </a>
 </div>
@@ -309,7 +309,7 @@ Review Steam's policy — use at your own risk.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/EBuhKiiSacdLhgj1l">
+  <a href="https://share.google/yoTb0JpXt6Y9UzckW">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-283593?style=for-the-badge&logo=google&labelColor=1A1A1A&color=7986CB" alt="Open the Guide" />
   </a>
 </div>
